@@ -1,0 +1,45 @@
+{
+  "cache_time": 14400,
+  "api_site": {
+    "ffzy": {
+      "name": "🎬主源-非凡",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "detail": "https://cj.ffzyapi.com"
+    },
+    "lzi": {
+      "name": "🎬主源-量子",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "https://cj.lzcaiji.com"
+    },
+    "wolong": {
+      "name": "🎬主源-卧龙",
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "detail": "https://wolongzyw.com"
+    },
+    "ikun": {
+      "name": "🎬备用-iKun",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "detail": "https://ikunzy.com"
+    },
+    "360": {
+      "name": "🎬备用-360",
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "detail": "https://360zy.com"
+    },
+    "guangsu": {
+      "name": "🎬高速线路",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "detail": "https://api.guangsuapi.com"
+    },
+    "wujin": {
+      "name": "🎬备用-无尽",
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "detail": "https://wujinzy.com"
+    },
+    "jinying": {
+      "name": "🎬补充-金鹰",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "detail": "https://jinyingzy.com"
+    }
+  }
+}
